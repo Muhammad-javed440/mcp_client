@@ -1,0 +1,5 @@
+uv init mcp_client  -> cd mcp_client  -> code .
+uv venv .venv -> .venv\Scripts\activate
+uv add requests
+uv add mcp
+uv run main.py     or    python .\main.py
